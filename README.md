@@ -35,8 +35,8 @@ This bot automates the process of navigating through the Soft Skills training co
 ## Features
 
 - **Auto-Login Attempt**: Tries to fill CNIC and Password fields.
-- **Alerts**: Beeps and prints a message if "Mark as completed" appears.
-- **Auto-Click**: Clicks "Next" button every 15 seconds.
+- **Auto-Click**: Clicks "Next" and "Mark as completed" button every 15 seconds.
+- **Alerts**: Beeps and prints a message if the targeted buttons cannot be found.
 - **Safety**: Stops if critical errors are detected.
 
 ## Troubleshooting
